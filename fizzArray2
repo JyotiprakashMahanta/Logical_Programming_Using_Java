@@ -1,0 +1,8 @@
+public String[] fizzArray2(int n) {
+  String arr[]=new String[n];
+  for(int index=0;index<n;index++){
+    // arr[index]=""+index;
+    arr[index]=String.valueOf(index);
+  }
+  return arr;
+}
