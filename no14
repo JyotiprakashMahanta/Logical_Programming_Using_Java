@@ -1,0 +1,16 @@
+public boolean no14(int[] nums) {
+  boolean got1=false;
+  boolean got4=false;
+  for(int n:nums){
+    if(n==1){
+      got1=true;
+    }
+    if(n==4){
+      got4=true;
+    }
+  }
+  // if(got1==false && got1==got4){
+  //   return true;
+  // }
+  return !(got1 && got4);
+}
