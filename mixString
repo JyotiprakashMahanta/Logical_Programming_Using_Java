@@ -1,0 +1,15 @@
+public String mixString(String a, String b) {
+  int aStrLength=a.length();
+  int bStrLength=b.length();
+  int bigString=bStrLength>aStrLength?bStrLength:aStrLength;
+  String res="";
+  for(int i=0;i<bigString;i++){
+    if(aStrLength>i){
+      res+=a.charAt(i);
+    }
+    if(bStrLength>i){
+      res+=b.charAt(i);
+    }
+  }
+  return res;
+}
