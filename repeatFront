@@ -1,0 +1,10 @@
+public String repeatFront(String str, int n) {
+  String result="";
+  while(n>0){
+    for(int i=0;i<n;i++){
+      result+=str.charAt(i);
+    }
+    n--;
+  }
+  return result;
+}
